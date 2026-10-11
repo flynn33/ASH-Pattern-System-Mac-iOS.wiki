@@ -1,0 +1,5 @@
+# Getting started — 1.0.0-rc.1
+
+Acquire only public ASHCore and/or ASHPatternSystem products. Source SwiftPM uses exact 1.0.0-rc.1 and package identity ash-pattern-system-mac-ios; qualify an immutable source revision before the release tag. Binary integration uses the verified curated aggregate's local Package.swift and both XCFrameworks. Link/embed Core once, including when both products are declared.
+
+[Integration guide](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0-rc.1/docs/sdk-integration.md) includes manifests and commands. [Public-only example](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0-rc.1/Examples/SDKConsumer/docs/ConsumerAcceptance.md) runs Core-only/composed/dual consumers and native iPhone/iPad checks. [API](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0-rc.1/docs/sdk-api-and-lifecycle.md) explains context and session ownership; [migration](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0-rc.1/docs/sdk-migration.md) records deliberate changes from unpublished prior code.
