@@ -1,7 +1,7 @@
-# Conformance and release status — 1.0.0
+# Conformance and release status — 2.0.0-dev.1
 
-The delivery is an unsigned native SDK release, with canonical 1.0.0-rc.3 independently bound. It is not a signed product application. Historical app-readiness receipts under completion-evidence retain their original scope.
+The 2.0.0-dev.1 source preview adopts APS 2.0.0-dev.1. Previous acceptance reports and binary downloads apply to their original versions.
 
-Source coverage includes all 10,340 pinned raw vectors, strict root/nested Debug/Release tests, canonical chain and actual safety-wrapper validation, bounded support export tests and session ThreadSanitizer. Final delivery additionally requires clean integrated archives, public Git SHA/tag consumers, extracted/downloaded binary consumers, iPhone/iPad runtime, negative artifact gates, six realization reviews and actual source/wiki synchronization. Static contract success is narrower than runtime evidence.
+The source suite exercises 10,344 pinned vectors. Release qualification also requires clean archives, public Git and binary consumers, simulator execution, artifact checks, release profiles and verification of downloaded packages.
 
-[Release record](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0/docs/sdk-acceptance.md), [release notes](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0/docs/sdk-release-notes.md) and final release manifests report actual identities/results. [Owner procedure](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/v1.0.0/docs/sdk-owner-validation.md) remains pending for physical devices, older OS/compiler and Intel runtime. No notarization, App Store/TestFlight or product accessibility acceptance is claimed.
+[Release record](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/main/docs/sdk-acceptance.md), [release notes](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/main/docs/sdk-release-notes.md) describe the source and remaining release gates. [Owner procedure](https://github.com/flynn33/ASH-Pattern-System-Mac-iOS/blob/main/docs/sdk-owner-validation.md) remains pending for physical devices, older OS/compiler and Intel runtime. No notarization, App Store/TestFlight or product accessibility acceptance is claimed.

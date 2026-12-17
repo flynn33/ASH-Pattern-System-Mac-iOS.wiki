@@ -11,20 +11,20 @@ This page summarizes the canonical research-aligned math baseline used by the AS
 | Canonical transform | `x' = x XOR c`, `c in C subset F2^9` |
 | Codeword set size | 16 members |
 | Code parameters | `[9, 4, 4]` doubly-even linear code |
-| Averaging operator | `T f(x) = (1/|C|) sum f(x XOR c)` |
+| Averaging operator | `T f(x) = (1/16) sum f(x XOR c)` |
 | Averaging property | `T^2 = T` (idempotent projection) |
 | Branching status | First-class canonical capability |
 
 ## Codeword Set Overview
 
-The canonical codeword set `C` is fully closed and fixed.
+The fourth generator is `100110001`. All 16 masks preserve the eighth displayed bit (`b7`), and eight flip the ninth (`b8`). The two additional reference vectors are independent of each other and lie in the span of the four generators.
+
+See the [pinned APS 2.0 definition](https://github.com/flynn33/ASH-Pattern-System/blob/2587931f761f08049f43dbc004faf7b747d1976d/specs/core/codeword-set.pseudo.md). The SDK retains its local specification bodies for historical comparison.
 
 - Size: 16 codewords
 - Construction: XOR-closure of 4 independent generators
 - Weight distribution: `{0: 1, 4: 14, 8: 1}`
 - Orbit count: `512 / 16 = 32`
-
-Reference: immutable canonical 1.0.0-rc.3 at `50d7e5ab88932a4a967ffc2c83bd18fae45b73c8`; local spec bodies are historical. SDK version is independently 1.0.0.
 
 ## Critical Invariants
 
